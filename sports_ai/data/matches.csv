@@ -1,0 +1,33 @@
+date,home_team,away_team,home_score,away_score,status
+2023-08-01,Arsenal,Chelsea,2,1,FINISHED
+2023-08-02,Liverpool,Manchester City,1,3,FINISHED
+2023-08-03,Manchester United,Tottenham,0,2,FINISHED
+2023-08-04,Chelsea,Arsenal,1,0,FINISHED
+2023-08-05,Manchester City,Liverpool,2,1,FINISHED
+2023-08-06,Tottenham,Manchester United,3,1,FINISHED
+2023-08-07,Arsenal,Liverpool,2,2,FINISHED
+2023-08-08,Chelsea,Manchester City,0,4,FINISHED
+2023-08-09,Manchester United,Arsenal,1,3,FINISHED
+2023-08-10,Tottenham,Chelsea,2,0,FINISHED
+2023-08-11,Liverpool,Manchester United,4,0,FINISHED
+2023-08-12,Manchester City,Tottenham,3,2,FINISHED
+2023-08-13,Arsenal,Manchester City,1,2,FINISHED
+2023-08-14,Chelsea,Liverpool,1,1,FINISHED
+2023-08-15,Manchester United,Chelsea,2,1,FINISHED
+2023-08-16,Tottenham,Arsenal,0,3,FINISHED
+2023-08-17,Liverpool,Tottenham,2,1,FINISHED
+2023-08-18,Manchester City,Manchester United,3,0,FINISHED
+2023-08-19,Arsenal,Liverpool,0,3,FINISHED
+2023-08-20,Chelsea,Manchester City,1,2,FINISHED
+2023-08-21,Manchester United,Arsenal,1,1,FINISHED
+2023-08-22,Tottenham,Chelsea,2,2,FINISHED
+2023-08-23,Liverpool,Manchester United,3,1,FINISHED
+2023-08-24,Manchester City,Tottenham,4,1,FINISHED
+2023-08-25,Arsenal,Manchester City,1,0,FINISHED
+2023-08-26,Chelsea,Liverpool,0,2,FINISHED
+2023-08-27,Manchester United,Chelsea,2,0,FINISHED
+2023-08-28,Tottenham,Arsenal,1,2,FINISHED
+2023-08-29,Liverpool,Tottenham,3,0,FINISHED
+2023-08-30,Manchester City,Manchester United,2,1,FINISHED
+2023-09-01,Arsenal,Chelsea,0,0,SCHEDULED
+2023-09-02,Liverpool,Manchester City,0,0,SCHEDULED
